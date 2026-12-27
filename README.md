@@ -39,6 +39,7 @@ ymh459-elfamak-venom3x/
 ├── lab7-ai-safety-challenge/            Çıktı: AI Fail-Safe Decision → EP 03 + EP 15
 │   ├── lab7-genel-surum.md
 │   └── lab7-paketpro-surumu.md
+├── pasif-dinleme-raporu.md              Pasif keşif (OSINT) raporu → LAB 3 ve LAB 5'i besler
 └── swot-smart.md                        SWOT → TOWS → SMART → 90 günlük plan
 ```
 
@@ -49,7 +50,7 @@ ymh459-elfamak-venom3x/
 
 ## Okuma sırası
 
-`00 → lab1 → lab2 → lab3 → lab4 → lab5 → lab6 → lab7 → swot-smart`. Her lab bir öncekinin çıktısını kullanır: LAB 3 senaryoları LAB 1 fonksiyonları ile LAB 2 kapılarından doğar; LAB 4 LAB 3'ün en yüksek skorlu senaryolarını tasarım gereksinimleriyle kırar; LAB 5 bir zafiyet kaydını LAB 2 kapıları ve LAB 3 senaryoları üzerinden karara bağlar; LAB 6 aynı kapılardan biri kullanıldığında olay müdahalesini CRA'nın bildirim takvimine oturtur; LAB 7 olası bir YZ eklentisini emniyet zincirinin dışında tutan kuralları koyar. `swot-smart.md` bu yedi labdan her hafta toplanan bulguları SWOT'a, stratejiye ve 90 günlük plana çevirir.
+`00 → lab1 → lab2 → lab3 → lab4 → lab5 → lab6 → lab7 → swot-smart`. Her lab bir öncekinin çıktısını kullanır: LAB 3 senaryoları LAB 1 fonksiyonları ile LAB 2 kapılarından doğar; LAB 4 LAB 3'ün en yüksek skorlu senaryolarını tasarım gereksinimleriyle kırar; LAB 5 bir zafiyet kaydını LAB 2 kapıları ve LAB 3 senaryoları üzerinden karara bağlar; LAB 6 aynı kapılardan biri kullanıldığında olay müdahalesini CRA'nın bildirim takvimine oturtur; LAB 7 olası bir YZ eklentisini emniyet zincirinin dışında tutan kuralları koyar. `swot-smart.md` bu yedi labdan her hafta toplanan bulguları SWOT'a, stratejiye ve 90 günlük plana çevirir. `pasif-dinleme-raporu.md` ise makineye hiç dokunmadan yapılan bir pasif keşif (OSINT) raporudur; açık kaynak bulgularını LAB 3 risk puanlarına ve LAB 5 zafiyet kararına bağlar, canlı trafik kaydı içermez.
 
 ## Yöntem ve sınırlar
 
