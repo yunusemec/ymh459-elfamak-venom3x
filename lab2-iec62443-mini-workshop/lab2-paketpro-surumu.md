@@ -61,6 +61,9 @@
 | **K-04** Paylaşılan panel hesabı / parametre yetkisi | V-19, V-20 | Kim olduğu bilinmeden parametre değişimi |
 | **K-05** Fabrika / ofis ağı bağlantısı (**Varsayım**) | V-26, V-13 | IT ağından makineye yol |
 | **K-06** Emniyet konfigürasyonuna mühendislik erişimi | V-12, V-17, V-32 | Emniyete doğrudan dokunan kapı |
+| **K-07** Devir / ömür döngüsü kapısı | V-17, V-22, V-23, V-28, V-30 | Makine el/durum değiştirdiğinde (ikinci el satış, yeniden devreye alma, hurda) içindeki doğrulanmamış emniyet ayarı, kimlik bilgileri ve reçeteler bir güven sınırını geçer |
+
+> **K-07 — yedinci erişim yolu kategorisi.** K-01…K-06 ve envanterin altı kategorisi (donanım, yazılım, hesap, sertifika/anahtar, dış bağlantı, veri akışı) hep makine **kurulu, çalışır ve ağda** iken açık olan bir *şeydir*. K-07 ise bir *şey* değil **bir andır**: makinenin **devir/ömür döngüsü anı**. Bu yüzden altıya indirgenemez. LAB 3 R-05 bu kapıyı kullanır.
 
 ## Görev A — varlıkları bölgelere ayırın
 
